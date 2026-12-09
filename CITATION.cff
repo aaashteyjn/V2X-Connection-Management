@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "V2X Connection Management Using Reinforcement Learning"
+authors:
+  - family-names: Dobershtein
+    given-names: Alina
+preferred-citation:
+  type: conference-paper
+  title: "A Model of Adaptive Connection Management in V2X Communication Systems Based on 5G NR Sidelink"
+  authors:
+    - family-names: Dobershtein
+      given-names: A. S.
+    - family-names: Begishev
+      given-names: V. O.
+  year: 2026
+  start: 109
+  end: 114
+  url: https://events.rudn.su/event/306/attachments/1167/2729/ittmm-2026.pdf
