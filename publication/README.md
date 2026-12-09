@@ -1,1 +1,2 @@
-Conference publication
+# ITTMM 2026
+A. S. Dobershtein and V. O. Begishev, *A Model of Adaptive Connection Management in V2X Communication Systems Based on 5G NR Sidelink*, pp. 109–114, RUDN University, 2026. ISBN 978-5-209-12948-6. April 13–18, Moscow. [Official proceedings](https://events.rudn.su/event/306/attachments/1167/2729/ittmm-2026.pdf). Article CC BY 4.0; English translations are unofficial. Confirm permission for poster and other third-party materials before public distribution.
