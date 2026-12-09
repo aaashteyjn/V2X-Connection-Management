@@ -1,0 +1,10 @@
+scenario,policy,mean_reward,outage_rate
+highway,Q-learning,83.05623,0.2047111111
+highway,Always LoS,-406.55566,0.4711111111
+highway,Rule-based,75.18704,0.2163888889
+urban,Q-learning,78.56949,0.1867888889
+urban,Always LoS,-756.31992,0.6796666667
+urban,Rule-based,106.0425867,0.1639666667
+suburban,Q-learning,109.23365,0.1938777778
+suburban,Always LoS,-238.6109933,0.3667777778
+suburban,Rule-based,104.1877133,0.2021111111
